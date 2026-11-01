@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @pvella
-- 👀 I’m interested in Android, iOS, Unity, Java, Oracle, LiquiBase, Snowflake, Python, Machine Learning, Postgres, Airflow
+- 👀 I’m interested in Android, iOS, Unity, Java, Oracle, LiquiBase, Snowflake, Python, Machine Learning, Postgres, Airflow and the founder/owner of psgames
 - 🌱 I’m currently learning AgenticAI Frameworks
 - 💞️ I’m looking to expand my experiences and collaborate with like minded individuals
 - 📫 How to reach me pvella@gmail.com
