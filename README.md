@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @pvella
-- 👀 I’m interested in Android, iOS, Unity, Java, Oracle, LiquiBase, Snowflake, Python, Machine Learning, Postgres, Airflow and the founder/owner of psgames
-- 🌱 I’m currently learning AgenticAI Frameworks
-- 💞️ I’m looking to expand my experiences and collaborate with like minded individuals
-- 📫 How to reach me pvella@gmail.com
+## Hi, I'm Paul Vella 👋
 
-<!---
-pvella/pvella is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Founder of **PS Games Pty Ltd** and Director of Cloud & Applications / CISO at **PowerTech Consulting**. 30+ years building games and software.
+
+🎮 **PS Games** — mobile games on iOS & Android: HK Mahjong, Chessmith, Sudoku and more.
+🤖 **Now building** — agentic AI: multi-agent systems, LLM-driven tooling, and cloud security automation.
+☁️ **Cloud** — AWS & Azure, serverless, infrastructure-as-code.
+
+**Tech I work with:** Python · TypeScript · Android · iOS · Unity · Godot · Java · Postgres · Snowflake · Airflow · AWS · Azure · Cloudflare
+
+🌱 Currently deep in **agentic AI frameworks** and LLM-driven security tooling.
+💞️ Keen to collaborate with like-minded builders.
+📫 Reach me: pvella@gmail.com
