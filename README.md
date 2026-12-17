@@ -1,6 +1,6 @@
 ## Hi, I'm Paul Vella 👋
 
-Founder of **PS Games Pty Ltd** and Director of Cloud & Applications / CISO at **PowerTech Consulting**. 30+ years building games and software.
+Founder of **PS Games Pty Ltd** and Director of Cloud & Applications / CISO at **PowerTech Consulting**. 30+ years consulting and software.
 
 🎮 **PS Games** — mobile games on iOS & Android: HK Mahjong, Chessmith, Sudoku and more.
 🤖 **Now building** — agentic AI: multi-agent systems, LLM-driven tooling, and cloud security automation.
